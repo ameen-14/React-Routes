@@ -1,4 +1,5 @@
-import {Link} from 'react-router-dom'
+import {Link,NavLink} from 'react-router-dom'
+
 function Navbar() {
     return (
         <header className= "header">             
@@ -6,7 +7,7 @@ function Navbar() {
                 <img className= "image-logo" src='/lotus.jpg' alt= "Comp logo" /> 
                 <Link to="/">Home</Link> | {"  "}        
                 <Link to="/Order">Order</Link> | {"  "}
-                <Link to ="/Contact">Contact</Link>                                               
+                <NavLink to ="/Contact">Contact</NavLink>  
             </nav>
         </header>    
     )

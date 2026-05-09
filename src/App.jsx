@@ -1,5 +1,5 @@
 
-import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, Link, NavLink } from 'react-router-dom'
 import Navbar from './Navbar'
 import './App.css'
 import Home from '/src/home'
@@ -10,7 +10,7 @@ function App() {
 
   return (    
     <>      
-      <h1>Welcome to Pizza Home</h1>
+      <h1 >Welcome to Pizza Home</h1>
       <Navbar />       
       
       <Routes>
